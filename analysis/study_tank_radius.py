@@ -35,6 +35,7 @@ def perform_analysis():
     # Define tank dimensions
     body_length = 5
     radii = [i / 100 for i in range(25, 276, 25)]
+    radii = [1.5]
     labels = [f'{radius} m' for radius in radii]
 
     # Perform the analysis
