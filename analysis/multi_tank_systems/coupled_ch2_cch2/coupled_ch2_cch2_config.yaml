@@ -19,7 +19,7 @@ geometry:
   # Tank 1: CH2 - High pressure compressed hydrogen (user-defined sizing)
   1:
     phi: 3.0                             # Length/radius ratio (L/R)
-    radius: 0.8                          # m (user-specified radius for 150kg fuel capacity)
+    radius: 0.7                          # m (user-specified radius for 150kg fuel capacity)
     initial_pressure: 70000000           # Pa (700 bar - high pressure gaseous storage)
     initial_temperature: 330.0           # K (room temperature - ensure proper initialization)
     initial_density: 42.0                # kg/m³ (calculated for 700 bar at 330K)
@@ -78,8 +78,8 @@ coupling_rules:
       bidirectional: false               # Only source → target flow
       max_flow_rate_kg_s: 0.10          # kg/s
     hysteresis:
-      activation_threshold_bar: 20.0    # Open valve when Tank 2 pressure ≤ 20 bar (activation condition)
-      deactivation_threshold_bar: 23.0  # Close valve when Tank 2 pressure ≥ 23 bar (deactivation condition)
+      activation_threshold_bar: 16.0    # Open valve when Tank 2 pressure ≤ 20 bar (activation condition)
+      deactivation_threshold_bar: 20.0  # Close valve when Tank 2 pressure ≥ 23 bar (deactivation condition)
 
 # Solver configuration - optimized for coupling dynamics
 solver:
