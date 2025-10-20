@@ -73,8 +73,8 @@ network:
     from_node: 1
     to_node: 2
     activation_conditions:
-      pressure_open_bar: 16.0
-      pressure_close_bar: 30.0
+      pressure_open_bar: 20.0
+      pressure_close_bar: 40.0
     flow_physics:
       orifice_flow:
         orifice_diameter_m: 0.002
