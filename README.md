@@ -6,7 +6,7 @@ Core simulation logic lives in `src/`, while study-specific entry points and YAM
 ## Important Disclaimer
 
 - This project is still under construction.
-- You do not have permission to share this repository, its data, or outputs outside the authorized group.
+- You do not have permission to share this repository, or its source material. You may use its output in your project.
 - For your own development, create a private fork and work there.
 
 ## Environment Setup
