@@ -29,7 +29,6 @@ micromamba activate hython
 - `src/`: reusable physics, thermodynamics, fluid models, and multistate orchestration.
 - `analysis/`: runnable analyses (drivers + YAML scenarios).
 - `analysis/multistate_systems/DSE/`: Design Study Environment (DSE) cases, including dormancy and discharge.
-- `output/` (and analysis-local `output/` folders): generated results and plots.
 
 ## The example analysis you can base your work off
 
@@ -74,4 +73,4 @@ Both analyses write outputs under:
 
 - Start from the existing YAML files and modify only one parameter group at a time.
 - Keep your own branch/fork for experiments and documentation.
-- If results look non-physical, first confirm you are using the `hython` environment.
+- If results look non-physical, first confirm you are using the `hython` environment - CoolProp is the usual suspect when things go left.
